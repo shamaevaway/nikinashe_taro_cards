@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#12081f" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Tarot Veil" />
+  <meta name="description" content="Мобильное PWA-приложение для интерактивных раскладов Таро: шёпот карт, выбор карт, история и предсказания." />
+  <title>Tarot Veil — расклады Таро</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/icons/icon-192.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <div class="noise"></div>
+
+    <header class="topbar">
+      <button class="icon-button" id="backBtn" type="button" aria-label="Назад" hidden>‹</button>
+      <div class="brand-lockup" aria-label="Tarot Veil">
+        <span class="brand-sigil">✦</span>
+        <span class="brand-text">Tarot Veil</span>
+      </div>
+      <button class="icon-button" id="historyBtn" type="button" aria-label="История раскладов">☾</button>
+    </header>
+
+    <main id="app" class="screen-root"></main>
+
+    <nav class="bottom-nav" id="bottomNav" aria-label="Навигация приложения">
+      <button class="nav-item active" data-nav="home" type="button">
+        <span>✦</span>
+        <small>Расклад</small>
+      </button>
+      <button class="nav-item" data-nav="daily" type="button">
+        <span>☉</span>
+        <small>Карта дня</small>
+      </button>
+      <button class="nav-item" data-nav="history" type="button">
+        <span>☾</span>
+        <small>История</small>
+      </button>
+    </nav>
+  </div>
+
+  <template id="starTemplate">
+    <span class="star"></span>
+  </template>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
